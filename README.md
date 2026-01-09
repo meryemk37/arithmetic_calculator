@@ -12,4 +12,5 @@ This Python program allows users to perform addition, subtraction, multiplicatio
 - Supports floating-point numbers
 
 # Usage
+
 Run arithmetic_calculator.py in Python and follow the prompts.
